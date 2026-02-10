@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家居内饰展示 - New Bee</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>New Bee</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="pages/categories.html">分类</a></li>
+                    <li><a href="pages/products.html">产品</a></li>
+                    <li><a href="pages/about.html">关于我们</a></li>
+                    <li><a href="pages/contact.html">联系我们</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主内容 -->
+    <main>
+        <!-- 轮播展示区 -->
+        <section class="carousel">
+            <div class="slider">
+                <div class="carousel-slide active">
+                    <img src="images/现代客厅.jpg" alt="现代客厅装饰">
+                    <div class="slide-content">
+                        <h2>现代客厅装饰</h2>
+                        <p>打造舒适优雅的居住空间</p>
+                        <a href="pages/categories.html" class="btn">探索更多</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/北欧风.jpg" alt="北欧风卧室">
+                    <div class="slide-content">
+                        <h2>北欧风卧室</h2>
+                        <p>自然与设计的完美结合</p>
+                        <a href="pages/categories.html" class="btn">探索更多</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/中式.jpg" alt="中式典雅">
+                    <div class="slide-content">
+                        <h2>中式典雅</h2>
+                        <p>传承东方文化之美</p>
+                        <a href="pages/categories.html" class="btn">探索更多</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- 分类展示 -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">探索分类</h2>
+                <div class="category-grid">
+                    <div class="category-item">
+                        <div class="category-image" style="background-image: url('images/living-room.jpg');"></div>
+                        <h3>客厅</h3>
+                        <a href="pages/category.html?type=living" class="btn btn-small">查看</a>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-image" style="background-image: url('images/bedroom.jpg');"></div>
+                        <h3>卧室</h3>
+                        <a href="pages/category.html?type=bedroom" class="btn btn-small">查看</a>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-image" style="background-image: url('images/kitchen.jpg');"></div>
+                        <h3>厨房</h3>
+                        <a href="pages/category.html?type=kitchen" class="btn btn-small">查看</a>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-image" style="background-image: url('images/bathroom.jpg');"></div>
+                        <h3>浴室</h3>
+                        <a href="pages/category.html?type=bathroom" class="btn btn-small">查看</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 精选产品 -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 class="section-title">精选产品</h2>
+                <div class="product-grid">
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('images/现代简约沙发.jpg');"></div>
+                        <h3>现代简约沙发</h3>
+                        <p class="price">¥2,999</p>
+                        <a href="pages/product.html?id=1" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('images/北欧风格茶几.jpg');"></div>
+                        <h3>北欧风格茶几</h3>
+                        <p class="price">¥899</p>
+                        <a href="pages/product.html?id=2" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('images/轻奢吊灯.jpg');"></div>
+                        <h3>轻奢吊灯</h3>
+                        <p class="price">¥1,299</p>
+                        <a href="pages/product.html?id=3" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('images/简约书桌.jpg');"></div>
+                        <h3>简约书桌</h3>
+                        <p class="price">¥1,599</p>
+                        <a href="pages/product.html?id=4" class="btn btn-small">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我们简介 -->
+        <section class="about-intro">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>关于 New Bee</h2>
+                        <p>我们致力于为您提供高品质的家居内饰产品，让您的家更加温馨舒适。从现代简约到古典优雅，我们拥有各种风格的精选产品，满足您的不同需求。</p>
+                        <a href="pages/about.html" class="btn">了解更多</a>
+                    </div>
+                    <div class="about-image" style="background-image: url('images/about.jpg');"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>New Bee</h3>
+                    <p>让您的家更加温馨舒适</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="pages/categories.html">分类</a></li>
+                        <li><a href="pages/products.html">产品</a></li>
+                        <li><a href="pages/about.html">关于我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 江城麦当当区江城大道666号</li>
+                        <li><i class="fas fa-phone"></i> 400-666-6666</li>
+                        <li><i class="fas fa-envelope"></i> info@newbee.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 New Bee. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品列表 - New Bee</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>New Bee</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="categories.html">分类</a></li>
+                    <li><a href="products.html">产品</a></li>
+                    <li><a href="about.html">关于我们</a></li>
+                    <li><a href="contact.html">联系我们</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主内容 -->
+    <main>
+        <!-- 产品页面标题 -->
+        <section class="page-header">
+            <div class="container">
+                <h2>所有产品</h2>
+                <p>浏览我们的家居内饰产品，找到最适合您家的选择</p>
+            </div>
+        </section>
+
+        <!-- 产品筛选 -->
+        <section class="product-filters">
+            <div class="container">
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="category">分类:</label>
+                        <select id="category">
+                            <option value="all">所有分类</option>
+                            <option value="living-room">客厅</option>
+                            <option value="bedroom">卧室</option>
+                            <option value="kitchen">厨房</option>
+                            <option value="bathroom">浴室</option>
+                            <option value="lighting">灯具</option>
+                            <option value="home-office">书房</option>
+                            <option value="decor">装饰品</option>
+                            <option value="storage">收纳</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price">价格范围:</label>
+                        <select id="price">
+                            <option value="all">所有价格</option>
+                            <option value="0-500">¥0-¥500</option>
+                            <option value="500-1000">¥500-¥1000</option>
+                            <option value="1000-2000">¥1000-¥2000</option>
+                            <option value="2000+">¥2000以上</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="sort">排序:</label>
+                        <select id="sort">
+                            <option value="default">默认排序</option>
+                            <option value="price-asc">价格从低到高</option>
+                            <option value="price-desc">价格从高到低</option>
+                            <option value="name-asc">名称从A到Z</option>
+                            <option value="name-desc">名称从Z到A</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 产品展示 -->
+        <section class="products">
+            <div class="container">
+                <div class="product-grid" id="product-grid">
+                    <!-- 产品项将通过JavaScript动态生成 -->
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/现代简约沙发.jpg');"></div>
+                        <h3>现代简约沙发</h3>
+                        <p class="price">¥2,999</p>
+                        <a href="product.html?id=1" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/北欧风格茶几.jpg');"></div>
+                        <h3>北欧风格茶几</h3>
+                        <p class="price">¥899</p>
+                        <a href="product.html?id=2" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/轻奢吊灯.jpg');"></div>
+                        <h3>轻奢吊灯</h3>
+                        <p class="price">¥1,299</p>
+                        <a href="product.html?id=3" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/简约书桌.jpg');"></div>
+                        <h3>简约书桌</h3>
+                        <p class="price">¥1,599</p>
+                        <a href="product.html?id=4" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/舒适床垫.jpg');"></div>
+                        <h3>舒适床垫</h3>
+                        <p class="price">¥3,999</p>
+                        <a href="product.html?id=5" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/时尚餐桌.jpg');"></div>
+                        <h3>时尚餐桌</h3>
+                        <p class="price">¥1,899</p>
+                        <a href="product.html?id=6" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/装饰画.jpg');"></div>
+                        <h3>装饰画</h3>
+                        <p class="price">¥399</p>
+                        <a href="product.html?id=7" class="btn btn-small">查看详情</a>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image" style="background-image: url('../images/收纳柜.jpg');"></div>
+                        <h3>收纳柜</h3>
+                        <p class="price">¥1,199</p>
+                        <a href="product.html?id=8" class="btn btn-small">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>New Bee</h3>
+                    <p>让您的家更加温馨舒适</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="../index.html">首页</a></li>
+                        <li><a href="categories.html">分类</a></li>
+                        <li><a href="products.html">产品</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 江城麦当当区江城大道666号</li>
+                        <li><i class="fas fa-phone"></i> 400-666-6666</li>
+                        <li><i class="fas fa-envelope"></i> info@newbee.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 New Bee. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <style>
+        /* 产品页面特定样式 */
+        .page-header {
+            background-color: #fff;
+            padding: 100px 0 50px;
+            text-align: center;
+            margin-top: 70px;
+        }
+
+        .page-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .product-filters {
+            background-color: #f8f8f8;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .filter-group label {
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .filter-group select {
+            padding: 8px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            background-color: #fff;
+        }
+
+        .products {
+            padding: 50px 0;
+        }
+
+        @media (max-width: 768px) {
+            .page-header h2 {
+                font-size: 2rem;
+            }
+
+            .filters {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .filter-group {
+                width: 100%;
+            }
+
+            .filter-group select {
+                width: 100%;
+            }
+        }
+    </style>
+    <script>
+        // 产品筛选功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryFilter = document.getElementById('category');
+            const priceFilter = document.getElementById('price');
+            const sortFilter = document.getElementById('sort');
+            const productGrid = document.getElementById('product-grid');
+            const products = Array.from(productGrid.children);
+
+            function filterProducts() {
+                const category = categoryFilter.value;
+                const price = priceFilter.value;
+                const sort = sortFilter.value;
+
+                // 筛选产品
+                let filteredProducts = products;
+
+                // 按分类筛选
+                if (category !== 'all') {
+                    filteredProducts = filteredProducts.filter(product => {
+                        // 这里可以根据实际情况调整筛选逻辑
+                        return true;
+                    });
+                }
+
+                // 按价格筛选
+                if (price !== 'all') {
+                    filteredProducts = filteredProducts.filter(product => {
+                        // 这里可以根据实际情况调整筛选逻辑
+                        return true;
+                    });
+                }
+
+                // 排序
+                if (sort !== 'default') {
+                    filteredProducts.sort((a, b) => {
+                        const priceA = parseFloat(a.querySelector('.price').textContent.replace('¥', '').replace(',', ''));
+                        const priceB = parseFloat(b.querySelector('.price').textContent.replace('¥', '').replace(',', ''));
+                        const nameA = a.querySelector('h3').textContent;
+                        const nameB = b.querySelector('h3').textContent;
+
+                        if (sort === 'price-asc') {
+                            return priceA - priceB;
+                        } else if (sort === 'price-desc') {
+                            return priceB - priceA;
+                        } else if (sort === 'name-asc') {
+                            return nameA.localeCompare(nameB);
+                        } else if (sort === 'name-desc') {
+                            return nameB.localeCompare(nameA);
+                        }
+                        return 0;
+                    });
+                }
+
+                // 更新产品网格
+                productGrid.innerHTML = '';
+                filteredProducts.forEach(product => {
+                    productGrid.appendChild(product);
+                });
+            }
+
+            // 添加筛选事件监听器
+            categoryFilter.addEventListener('change', filterProducts);
+            priceFilter.addEventListener('change', filterProducts);
+            sortFilter.addEventListener('change', filterProducts);
+        });
+    </script>
+</body>
+</html>
